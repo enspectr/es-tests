@@ -1,0 +1,3 @@
+[submodule "src/dmmpy"]
+	path = src/dmmpy
+	url = git@github.com:olegv142/dmmpy.git
